@@ -20,6 +20,5 @@ Welcome to the git-bloc-sandbox wiki!
   496  ls -la
   497  pwd
 ```
-
-http://installrails.com!
-[Install Rails](http://installrails.com)
+http://github.com - automatic!
+[GitHub](http://github.com)
