@@ -8,7 +8,7 @@ Welcome to the git-bloc-sandbox wiki!
   484  ssh-add -l
   485  ssh -vT git@github.com
   486  ssh-add -l
-  487  ssh-keygen -t rsa -b 4096 -C "martinrsoler@yahoo.com"
+  487  ssh-keygen -t rsa -b 4096 -C "blahbeedeeblah@something.com"
   488  eval "$(ssh-agent -s)"
   489  ssh-add ~/.ssh/id_rsa
   490  pbcopy < ~/.ssh/id_rsa.pub
